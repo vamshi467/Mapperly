@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+
+    <PackageId>Mapperly</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Vamshi Krishna Jakkula</Authors>
+    <Company></Company>
+    <Description>Mapperly is a lightweight, reflection-based object-to-object mapper for .NET.</Description>
+    <PackageTags>mapper mapping automapper object-mapper reflection</PackageTags>
+    <RepositoryUrl>https://github.com/vamshi/Mapperly</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/vamshi/Mapperly</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>
